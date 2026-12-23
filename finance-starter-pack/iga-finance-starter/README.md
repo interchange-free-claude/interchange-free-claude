@@ -22,4 +22,4 @@ Outputs are drafts for a qualified person to review. Nothing here is accounting,
 
 ## Get help
 
-Interchange Global Advisors: (307) 313-6482, hello@interchange-global.com, https://www.interchange-global.com/contact-us?topic=skill-packs
+Interchange Global Advisors: (307) 313-6482, make-your-connection@interchange-global.com, https://www.interchange-global.com/contact-us?topic=skill-packs
