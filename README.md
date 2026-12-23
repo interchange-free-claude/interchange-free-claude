@@ -1,1 +1,9 @@
 # interchange-free-claude
+
+Free Claude skills from Interchange Global Advisors, LLC.
+
+- [Finance Starter Pack](finance-starter-pack/iga-finance-starter/README.md): cash runway, month-end close and budget variance
+
+## License
+
+The skills are licensed under the [Apache License 2.0](LICENSE). The license gives no rights to the Interchange name, logo or other marks. The logo and artwork in the calculator page are not licensed for reuse.
