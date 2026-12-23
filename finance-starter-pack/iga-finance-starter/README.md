@@ -10,9 +10,9 @@ Three free skills for founders, controllers and small finance teams that use Cla
 
 ## Install
 
-**Claude app:** upload one skill at a time in the skills settings. Each skill folder is its own upload.
+**Claude app:** zip one skill folder, then upload it in the skills settings. Do the same for each skill you want.
 
-**Claude Code:** add this folder as a plugin.
+**Claude Code:** start it with this folder as a plugin: `claude --plugin-dir ./iga-finance-starter`
 
 ## What it does with your data
 
@@ -26,4 +26,8 @@ The skills are free to use, change and share under the Apache License 2.0. See L
 
 ## Get help
 
-Interchange Global Advisors: (307) 313-6482, make-your-connection@interchange-global.com, https://www.interchange-global.com/contact-us?topic=skill-packs
+Interchange can fit these skills to your books and work through the first close alongside your team.
+
+- Call: [(307) 313-6482](tel:+13073136482)
+- Email: [make-your-connection@interchange-global.com](mailto:make-your-connection@interchange-global.com)
+- Web: https://www.interchange-global.com/contact-us?topic=skill-packs
