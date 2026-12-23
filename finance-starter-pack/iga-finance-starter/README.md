@@ -20,6 +20,10 @@ The pack is plain text instructions. It has no scripts, no connectors and no net
 
 Outputs are drafts for a qualified person to review. Nothing here is accounting, tax, legal or investment advice. Interchange is not affiliated with, sponsored by or endorsed by Anthropic.
 
+## License
+
+The skills are free to use, change and share under the Apache License 2.0. See LICENSE. The license gives no rights to the Interchange name, logo or other marks.
+
 ## Get help
 
 Interchange Global Advisors: (307) 313-6482, make-your-connection@interchange-global.com, https://www.interchange-global.com/contact-us?topic=skill-packs
