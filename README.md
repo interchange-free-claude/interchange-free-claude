@@ -3,6 +3,7 @@
 Free Claude skills from Interchange Global Advisors, LLC.
 
 - [Finance Starter Pack](finance-starter-pack/iga-finance-starter/README.md): cash runway, month-end close and budget variance
+- [Cash runway calculator](https://interchange-free-claude.github.io/interchange-free-claude/finance-starter-pack/): try it in your browser
 
 ## License
 
