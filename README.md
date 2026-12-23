@@ -7,3 +7,10 @@ Free Claude skills from Interchange Global Advisors, LLC.
 ## License
 
 The skills are licensed under the [Apache License 2.0](LICENSE). The license gives no rights to the Interchange name, logo or other marks. The logo and artwork in the calculator page are not licensed for reuse.
+
+## Get help
+
+Interchange Global Advisors can fit these skills to your business.
+
+- Call: [(307) 313-6482](tel:+13073136482)
+- Email: [make-your-connection@interchange-global.com](mailto:make-your-connection@interchange-global.com)
