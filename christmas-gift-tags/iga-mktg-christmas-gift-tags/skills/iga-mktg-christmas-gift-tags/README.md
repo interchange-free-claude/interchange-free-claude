@@ -10,13 +10,13 @@ A Claude skill, free for personal use, that makes printable To and From gift tag
 
 ## Install
 
-**Claude app:** upload the ZIP in the skills settings. Code execution has to be on.
+**Claude app:** zip the `iga-mktg-christmas-gift-tags` skill folder, then upload it in the skills settings. Code execution has to be on.
 
-**Claude Code:** unzip the folder into `~/.claude/skills/`.
+**Claude Code:** copy the skill folder into `~/.claude/skills/`.
 
-## Your data
+## What it runs and your data
 
-The skill makes no network calls and sends nothing to Interchange. Names stay in your own Claude account, under your own settings. Interchange is not affiliated with, sponsored by or endorsed by Anthropic.
+The skill runs one Python script, `make_tags.py`, wherever Claude runs code for you. It writes the tag page to a file, and uses Chrome or Chromium, if it is installed, only to turn that page into a PDF. It makes no network calls and sends nothing to Interchange. Names stay in your own Claude account, under your own settings. Interchange is not affiliated with, sponsored by or endorsed by Anthropic.
 
 ## License
 
