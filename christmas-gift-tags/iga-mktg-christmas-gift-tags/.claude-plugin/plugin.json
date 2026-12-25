@@ -1,5 +1,6 @@
 {
   "name": "iga-mktg-christmas-gift-tags",
+  "displayName": "Interchange Christmas Gift Tags",
   "version": "1.0.1",
   "description": "Printable Christmas gift tags in six Art Deco designs, three in color and three black and white that go easy on ink.",
   "author": {
@@ -7,5 +8,15 @@
     "email": "make-your-connection@interchange-global.com"
   },
   "homepage": "https://www.interchange-global.com",
-  "license": "LicenseRef-Interchange-Personal-Use"
+  "license": "LicenseRef-Interchange-Personal-Use",
+  "icon": "./.claude-plugin/icon.png",
+  "repository": "https://github.com/interchange-free-claude/interchange-free-claude",
+  "documentationUrl": "https://github.com/interchange-free-claude/interchange-free-claude/blob/main/christmas-gift-tags/iga-mktg-christmas-gift-tags/README.md",
+  "supportUrl": "https://www.interchange-global.com/contact-us?topic=skill-packs",
+  "keywords": [
+    "christmas",
+    "gift-tags",
+    "printable",
+    "holiday"
+  ]
 }
